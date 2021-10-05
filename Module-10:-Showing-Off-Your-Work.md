@@ -1,0 +1,1 @@
+How to link to GitHub or specific projects on LinkedIn or on your resume.
