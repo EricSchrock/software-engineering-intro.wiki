@@ -21,3 +21,8 @@ Include a list of useful functions like "readlines()" with links to the Python d
 Should be done on a separate branch that can be PR'ed into master.
 
 Include instructions on how to fork this repo.
+
+**How to get help**
+
+Link to Python docs with explanation of how to search and when they will be helpful (e.g. you know the function name but not how to use it).
+Link to Stack Overflow with explanation of how to use it (e.g. Google what you are trying to do).
