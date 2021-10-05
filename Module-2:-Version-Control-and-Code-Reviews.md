@@ -19,3 +19,5 @@ Create a basic program that chooses a random restaurant from restaurants.txt.
 Include a list of useful functions like "readlines()" with links to the Python docs.
 
 Should be done on a separate branch that can be PR'ed into master.
+
+Include instructions on how to fork this repo.
