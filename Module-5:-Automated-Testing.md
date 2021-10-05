@@ -8,3 +8,5 @@ How to write good tests
 * Error handling
 
 Implement tests in test.py
+
+Best practice to write API and tests before writing code
