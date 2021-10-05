@@ -9,3 +9,4 @@ Definition of Done
 * No PEP8 violations
 * No static analysis violations (pylint)
 
+Put it into practice by creating a story for updating main.py to divide people into a configurable number of groups and then select a restaurant for each.
