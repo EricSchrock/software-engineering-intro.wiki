@@ -14,7 +14,7 @@ Mentors should look for opportunities to teach and introduce new things during P
 
 **Putting it into practice**
 
-Create a basic program that chooses a random restaurant from a txt files of area restaurants.
+Create a basic program that chooses a random restaurant from restaurants.txt.
 
 Include a list of useful functions like "readlines()" with links to the Python docs.
 
