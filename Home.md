@@ -12,4 +12,12 @@ How to link to GitHub or specific projects on LinkedIn or on your resume.
 
 Explain what SW engineering is.
 
+Convert this wiki to a README and move the template code to a separate repo so that students can fork it.
+
+Explain chosen tools
+* Python
+* Learn Python the Hard Way
+* VS Code
+* Github
+
 Split this into a mentee and mentor sections,
