@@ -9,3 +9,7 @@ It simulates a dev team environment.
 It allows me to leave a certain level of detail out of my tutorials (e.g. how to use git on Windows vs macOS vs Linux).
 
 How to link to GitHub or specific projects on LinkedIn or on your resume.
+
+Explain what SW engineering is.
+
+Split this into a mentee and mentor sections,
