@@ -20,4 +20,4 @@ Explain chosen tools
 * VS Code
 * Github
 
-Split this into a mentee and mentor sections.
+Split this into a mentee and mentor sections. Make the mentor section hidden but expandable. Give the mentor tips, e.g. story ideas.
