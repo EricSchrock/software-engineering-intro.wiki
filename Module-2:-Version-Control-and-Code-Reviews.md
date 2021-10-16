@@ -6,6 +6,12 @@ Hello World · GitHub Guides (will need additional guidance on using GitHub in V
 Git Handbook · GitHub Guides
 HgInit: a Mercurial tutorial by Joel Spolsky
 
+Setting up git
+```
+git config --global user.email "you@example.com"
+git config --global user.name "Your Name"
+```
+
 **Pull Requests and Code Reviews**
 
 Have him submit the initial project baseline for a PR and review it. All future changes should also be on their own branch and be reviewed as part of the PR.
