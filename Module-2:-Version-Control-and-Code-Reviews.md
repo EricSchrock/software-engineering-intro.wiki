@@ -12,6 +12,8 @@ git config --global user.email "you@example.com"
 git config --global user.name "Your Name"
 ```
 
+How to view the Markdown source of github readmes (like this guide).
+
 **Pull Requests and Code Reviews**
 
 Have him submit the initial project baseline for a PR and review it. All future changes should also be on their own branch and be reviewed as part of the PR.
